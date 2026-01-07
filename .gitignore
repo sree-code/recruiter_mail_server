@@ -1,0 +1,24 @@
+# Data directory
+/data/
+*.db
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Build
+target/
+*.class
+
+# Resume files (keep template only)
+/resume/*
+!/resume/.gitkeep
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+

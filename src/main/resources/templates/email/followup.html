@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .header {
+            margin-bottom: 20px;
+        }
+        .signature {
+            margin-top: 30px;
+        }
+        .cta {
+            margin: 20px 0;
+            padding: 15px;
+            background-color: #f5f5f5;
+            border-left: 4px solid #28a745;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <p>Dear <span th:text="${firstName}">Recruiter</span>,</p>
+        </div>
+
+        <p>
+            I wanted to follow up on my previous email regarding software engineering opportunities at your organization.
+        </p>
+
+        <p>
+            I understand you receive many inquiries, but I wanted to reiterate my strong interest in contributing
+            to your team. With my experience in full-stack development and proven track record of delivering
+            high-quality solutions, I believe I could be a valuable addition to your organization.
+        </p>
+
+        <div class="cta">
+            <p><strong>Key highlights of my experience:</strong></p>
+            <ul>
+                <li>✅ [X] years of professional software development experience</li>
+                <li>✅ Expertise in modern tech stack (Java/Spring Boot, React, AWS)</li>
+                <li>✅ Strong problem-solving and system design skills</li>
+                <li>✅ Collaborative team player with excellent communication skills</li>
+            </ul>
+            <p>
+                I would appreciate the opportunity to discuss how I can contribute to your team's success.
+                Are you available for a brief call this week or next?
+            </p>
+        </div>
+
+        <p>
+            Thank you again for your consideration. I look forward to connecting with you.
+        </p>
+
+        <div class="signature">
+            <p>Best regards,</p>
+            <p>
+
+                <strong>[Your Name]</strong><br>
+                Sr. Software Engineer<br>
+                📧 sreesumanthg@gmail.com<br>
+                📱 908-878-1052<br>
+                🔗 LinkedIn: https://www.linkedin.com/in/gorantla899/<br>
+                💻 GitHub: https://www.github.com/sree-code
+                💼 Portfolio: https://sreesumanth-portfolio.vercel.app/
+
+            </p>
+        </div>
+
+        <!-- Tracking pixel -->
+        <img src="${trackingUrl}" width="1" height="1" style="display:none" alt="" />
+    </div>
+</body>
+</html>
+

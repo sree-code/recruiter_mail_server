@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .header {
+            margin-bottom: 20px;
+        }
+        .signature {
+            margin-top: 30px;
+        }
+        .cta {
+            margin: 20px 0;
+            padding: 15px;
+            background-color: #f5f5f5;
+            border-left: 4px solid #007bff;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <p>Dear <span th:text="${firstName}">Recruiter</span>,</p>
+        </div>
+
+        <p>
+            I hope this email finds you well. My name is [Your Name], and I am a Full-Stack Software Engineer with
+            [X] years of experience in building scalable web applications and distributed systems.
+        </p>
+
+        <p>
+            I am reaching out to express my interest in software engineering opportunities at your organization.
+            I have a strong background in:
+        </p>
+
+        <ul>
+            <li><strong>Backend Development:</strong> Java, Spring Boot, Node.js, Python</li>
+            <li><strong>Frontend Development:</strong> React, Angular, TypeScript</li>
+            <li><strong>Cloud & DevOps:</strong> AWS, Docker, Kubernetes, CI/CD</li>
+            <li><strong>Databases:</strong> PostgreSQL, MySQL, MongoDB, Redis</li>
+        </ul>
+
+        <p>
+            I have successfully delivered projects that improved system performance, reduced operational costs,
+            and enhanced user experience. I'm passionate about clean code, test-driven development, and
+            continuous learning.
+        </p>
+
+        <div class="cta">
+            <p><strong>📎 I have attached my resume for your review.</strong></p>
+            <p>
+                I would love to discuss how my skills and experience align with opportunities at your organization.
+                Would you be available for a brief conversation in the coming weeks?
+            </p>
+        </div>
+
+        <p>
+            Thank you for your time and consideration. I look forward to hearing from you.
+        </p>
+
+        <div class="signature">
+            <p>Best regards,</p>
+            <p>
+                <strong>[Your Name]</strong><br>
+                Sr. Software Engineer<br>
+                📧 sreesumanthg@gmail.com<br>
+                📱 908-878-1052<br>
+                🔗 LinkedIn: https://www.linkedin.com/in/gorantla899/<br>
+                💻 GitHub: https://www.github.com/sree-code
+                💼 Portfolio: https://sreesumanth-portfolio.vercel.app/
+            </p>
+        </div>
+
+        <!-- Tracking pixel -->
+        <img th:src="${trackingUrl}" width="1" height="1" style="display:none" alt="" />
+    </div>
+</body>
+</html>
+

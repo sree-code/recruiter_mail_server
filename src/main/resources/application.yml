@@ -1,0 +1,99 @@
+spring:
+  application:
+    name: recruiter-mailer
+
+  # Database Configuration (H2 for local testing)
+  datasource:
+    url: jdbc:h2:file:./data/recruiterdb
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  # Mail Configuration
+  mail:
+    # For MailHog (local testing)
+    host: localhost
+    port: 1025
+    username:
+    password:
+    properties:
+      mail:
+        smtp:
+          auth: false
+          starttls:
+            enable: false
+
+    # For Gmail (production) - Uncomment and configure
+    # host: smtp.gmail.com
+    # port: 587
+    # username: your-email@gmail.com
+    # password: your-app-password
+    # properties:
+    #   mail:
+    #     smtp:
+    #       auth: true
+    #       starttls:
+    #         enable: true
+
+  # File upload
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+
+# Server Configuration
+server:
+  port: 8080
+
+# Application Configuration
+app:
+  resume:
+    path: resume/resume.pdf
+
+  tracking:
+    base-url: http://localhost:8080
+
+  followup:
+    after-hours: 48  # Send follow-up after 48 hours (2 days)
+
+  ignore:
+    after-days: 7  # Mark as ignored after 7 days
+
+  email:
+    from-address: sreesumanthg@gmail.com
+    from-name: Sreesumanth Gorantla
+    subject: "Regarding Full-Stack Software Engineering Opportunities"
+    followup-subject: "Following up: Software Engineering Opportunities"
+    throttle-min-ms: 300
+    throttle-max-ms: 800
+
+# Actuator endpoints (for monitoring)
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+  endpoint:
+    health:
+      show-details: always
+
+# Logging
+logging:
+  level:
+    com.gorasr6.recruiter_mailer: INFO
+    org.springframework.mail: DEBUG
+    org.hibernate.SQL: DEBUG
+
